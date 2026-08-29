@@ -2,7 +2,7 @@
 
 - [x] 1. 使用 Playwright 為 `index.html` 產生適合 LINE/手機瀏覽的高畫質全覽長圖（`images/full-preview.png`）
 - [x] 2. 調用 `editor-in-chief` 技能撰寫約 200 字吸睛社群分享短文（標註 Anthropic 原文來源導讀），並更新至 `README.md`
-- [ ] 3. 初始化 Git 儲存庫、配置 `.gitignore`，並透過 GitHub CLI 發布上傳至 GitHub
+- [x] 3. 初始化 Git 儲存庫、配置 `.gitignore`，並透過 GitHub CLI 發布上傳至 GitHub
 
 ## 驗收條件
 - 情境：`images/full-preview.png` 生成完整，寬度適配手機直式螢幕，字體清晰銳利，方便在 LINE/社群點開長圖一覽無遺。

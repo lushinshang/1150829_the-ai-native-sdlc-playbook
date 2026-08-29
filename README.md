@@ -1,6 +1,6 @@
 # The AI-Native SDLC Playbook（本地離線手冊與深度導讀）
 
-本專案收錄並整理由 Anthropic Claude 團隊發布的官方指南文章 **《The AI-Native SDLC Playbook》**，提供出版級的線上公開網頁（GitHub Pages）、離線獨立網頁（`index.html`）、Markdown 深度導讀專文、完整中英對照原文，以及 4 張依據 `md_to_html` 規範由 `codex exec` 生成的台灣繁體中文專業資訊架構圖。
+本專案收錄並整理由 Anthropic Claude 團隊發布的官方指南文章 **《The AI-Native SDLC Playbook》**，提供出版級的線上公開網頁（GitHub Pages，支援 RWD 自適應頂部全景導覽）、離線獨立網頁（`index.html`）、Markdown 深度導讀專文、完整中英對照原文，以及 4 張依據 `md_to_html` 規範由 `codex exec` 生成的台灣繁體中文專業資訊架構圖。
 
 ---
 
@@ -31,11 +31,12 @@
 
 | 文件名稱 | 類型 | 推薦度 | 說明 |
 | :--- | :--- | :--- | :--- |
-| [🌐 線上公開網頁 (GitHub Pages)](https://lushinshang.github.io/1150829_the-ai-native-sdlc-playbook/) | 🚀 線上即開網頁 | ⭐⭐⭐⭐⭐（最推薦） | 免下載直接線上閱讀，享 Notion 級護眼米白排版與 Lightbox 燈箱放大 |
-| [index.html](index.html) | 🌐 本地發布網頁 | ⭐⭐⭐⭐⭐ | 瀏覽器直接開啟本地檔案，零外部依賴秒開 |
+| [🌐 線上公開網頁 (GitHub Pages)](https://lushinshang.github.io/1150829_the-ai-native-sdlc-playbook/) | 🚀 線上即開網頁 | ⭐⭐⭐⭐⭐（最推薦） | 免下載直接線上閱讀，享頂部 RWD 自適應全覽圖、Notion 級護眼米白排版與 Lightbox 燈箱放大 |
+| [index.html](index.html) | 🌐 本地發布網頁 | ⭐⭐⭐⭐⭐ | 瀏覽器直接開啟本地檔案，手機電腦全自適應 |
 | [deep_guide.md](deep_guide.md) | 🌟 深度導讀專文 | ⭐⭐⭐⭐ | 融合專家思維與說書節奏，解構「寫 Code 快十倍，上線卻沒變快」的結構性瓶頸 |
 | [the-ai-native-sdlc-playbook.md](the-ai-native-sdlc-playbook.md) | 📖 完整原文排版 | ⭐⭐⭐ | 完整中英對照原文，支援 HackMD 語法與繁中架構圖嵌入 |
-| [images/full-preview.png](images/full-preview.png) | 📱 全文預覽長圖 | ⭐⭐⭐⭐ | 適合手機 / LINE 快速滑動瀏覽的超高解析度長圖 |
+| [images/overview-desktop.png](images/overview-desktop.png) | 🖥️ 橫式全覽圖 | ⭐⭐⭐⭐ | 16:9 寬幅，電腦大螢幕最佳全景導覽圖 |
+| [images/overview-mobile.png](images/overview-mobile.png) | 📱 直式全覽長圖 | ⭐⭐⭐⭐ | 直式比例，手機 / LINE 快速滑動瀏覽的超高解析度長圖 |
 | [README.md](README.md) | 📌 專案首頁 | — | 專案目錄結構與核心概念總覽 |
 
 ---
@@ -58,12 +59,14 @@ open index.html
 ```text
 .
 ├── README.md                                  # 本專案說明文件（含線上網址與社群短文）
-├── index.html                                 # 深度導讀獨立網頁（含 Lightbox、護眼排版與官方原文直連）
+├── index.html                                 # 深度導讀獨立網頁（頂部 RWD 全覽圖 + Lightbox）
 ├── deep_guide.md                              # 深度導讀專文（Markdown 格式）
 ├── the-ai-native-sdlc-playbook.md             # 完整文章 Markdown（支援 HackMD 語法）
 ├── images/                                    # 文章內嵌圖表與繁體中文圖片庫
 │   ├── og-image.jpg                           # 文章封面圖
 │   ├── hero-illustration.svg                  # 頂部向量插圖
+│   ├── overview-desktop.png                   # [RWD 橫式] 16:9 電腦螢幕頂部全景圖
+│   ├── overview-mobile.png                    # [RWD 直式] 手機端頂部直式全景長圖
 │   ├── full-preview.png                       # [全覽] 適合 LINE / 手機快速閱讀之全頁預覽長圖
 │   ├── 01-sdlc-lifecycle-shifts-zh-tw.png     # [繁中] 傳統 SDLC vs AI 原生 SDLC 瓶頸轉移圖
 │   ├── 02-ai-native-sdlc-overview-zh-tw.png   # [繁中] AI-Native SDLC 全景架構總覽圖
@@ -78,8 +81,9 @@ open index.html
     │   ├── 2026-08-29-convert-deep-guide-to-html/ # HTML 網頁轉換任務歸檔
     │   ├── 2026-08-29-link-to-original/       # 導航直連官方原文與平滑滾動歸檔
     │   ├── 2026-08-29-review-and-polish-html/ # 總編輯審查與圖說對齊歸檔
-    │   └── 2026-08-29-claude-review-index-html/ # Claude 对照審查與技術補強歸檔
-    └── publish-and-share/                     # 全覽圖、社群短文與 GitHub 發布任務
+    │   ├── 2026-08-29-claude-review-index-html/ # Claude 对照審查與技術補強歸檔
+    │   └── 2026-08-29-publish-and-share/      # 發布上線歸檔
+    └── rwd-top-overview-image/                # 頂部 RWD 自適應全覽圖任務
 ```
 
 ---
