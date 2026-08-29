@@ -1,6 +1,6 @@
 # The AI-Native SDLC Playbook（本地離線手冊與深度導讀）
 
-本專案收錄並整理由 Anthropic Claude 團隊發布的官方指南文章 **《The AI-Native SDLC Playbook》**，提供出版級的離線獨立網頁（`index.html`）、Markdown 深度導讀專文、完整中英對照原文，以及 4 張依據 `md_to_html` 規範由 `codex exec` 生成的台灣繁體中文專業資訊架構圖。
+本專案收錄並整理由 Anthropic Claude 團隊發布的官方指南文章 **《The AI-Native SDLC Playbook》**，提供出版級的線上公開網頁（GitHub Pages）、離線獨立網頁（`index.html`）、Markdown 深度導讀專文、完整中英對照原文，以及 4 張依據 `md_to_html` 規範由 `codex exec` 生成的台灣繁體中文專業資訊架構圖。
 
 ---
 
@@ -12,7 +12,8 @@
 > 
 > 本篇深度導讀精煉自 Anthropic 官方重磅指南《The AI-Native SDLC Playbook》（[原文出處](https://claude.com/blog/the-ai-native-sdlc-playbook)），完整拆解如何用「版本控制 Artifacts 閉環」加上「硬性 Hooks 沙盒防護欄」，讓 AI 自動跑完六大階段，人類專注在關鍵關卡審批。  
 > 
-> 🌐 **點擊閱讀獨立導讀網頁**：直接開啟 `index.html`（或查看本儲存庫）
+> 🌐 **線上完整導讀網頁**：[https://lushinshang.github.io/1150829_the-ai-native-sdlc-playbook/](https://lushinshang.github.io/1150829_the-ai-native-sdlc-playbook/)  
+> 📦 **GitHub 專案原始碼**：[https://github.com/lushinshang/1150829_the-ai-native-sdlc-playbook](https://github.com/lushinshang/1150829_the-ai-native-sdlc-playbook)
 
 ---
 
@@ -30,7 +31,8 @@
 
 | 文件名稱 | 類型 | 推薦度 | 說明 |
 | :--- | :--- | :--- | :--- |
-| [index.html](index.html) | 🌐 獨立發布級網頁 | ⭐⭐⭐⭐⭐（最推薦） | 瀏覽器直接開啟，享 Notion 級護眼米白排版、響應式佈局、Lightbox 圖片放大燈箱，頂部可一鍵直連官方原文 |
+| [🌐 線上公開網頁 (GitHub Pages)](https://lushinshang.github.io/1150829_the-ai-native-sdlc-playbook/) | 🚀 線上即開網頁 | ⭐⭐⭐⭐⭐（最推薦） | 免下載直接線上閱讀，享 Notion 級護眼米白排版與 Lightbox 燈箱放大 |
+| [index.html](index.html) | 🌐 本地發布網頁 | ⭐⭐⭐⭐⭐ | 瀏覽器直接開啟本地檔案，零外部依賴秒開 |
 | [deep_guide.md](deep_guide.md) | 🌟 深度導讀專文 | ⭐⭐⭐⭐ | 融合專家思維與說書節奏，解構「寫 Code 快十倍，上線卻沒變快」的結構性瓶頸 |
 | [the-ai-native-sdlc-playbook.md](the-ai-native-sdlc-playbook.md) | 📖 完整原文排版 | ⭐⭐⭐ | 完整中英對照原文，支援 HackMD 語法與繁中架構圖嵌入 |
 | [images/full-preview.png](images/full-preview.png) | 📱 全文預覽長圖 | ⭐⭐⭐⭐ | 適合手機 / LINE 快速滑動瀏覽的超高解析度長圖 |
@@ -40,10 +42,12 @@
 
 ## 🚀 快速開始
 
-直接以任一瀏覽器開啟本地 `index.html` 即可瀏覽：
+### 1. 直接在線上閱讀
+👉 **[點此開啟 GitHub Pages 線上深度導讀網頁](https://lushinshang.github.io/1150829_the-ai-native-sdlc-playbook/)**
 
+### 2. 在本地以瀏覽器開啟
 ```bash
-# macOS 快速開啟
+# macOS 快速開啟本地 HTML
 open index.html
 ```
 
@@ -53,7 +57,7 @@ open index.html
 
 ```text
 .
-├── README.md                                  # 本專案說明文件（含社群分享短文）
+├── README.md                                  # 本專案說明文件（含線上網址與社群短文）
 ├── index.html                                 # 深度導讀獨立網頁（含 Lightbox、護眼排版與官方原文直連）
 ├── deep_guide.md                              # 深度導讀專文（Markdown 格式）
 ├── the-ai-native-sdlc-playbook.md             # 完整文章 Markdown（支援 HackMD 語法）
